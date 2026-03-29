@@ -1,6 +1,6 @@
 # Hi 👋, I'm Asish Kumar Dalal
 
-### A passionate Python developer
+### A Software Engineer
 
 - 🔭 I'm currently working on **Ml-projects**
 
